@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Password Protected</title>
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
+        body {
+            background-image: url("https://github.com/Navina-07/pwd/blob/main/Cute%20Panda%20Keyboard%20Wallpaper.jpg?raw=true");
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            display: flex;
+            flex-direction: column; /* Stack password box and button */
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .login-box {
+            background: rgba(255, 255, 255, 0.8); /* Semi-transparent white */
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        input {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            width: 200px;
+            display: block;
+        }
+
+        button {
+            background-color: lightblue;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #add8e6;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-box">
+        <h2>Enter Password</h2>
+        <input type="password" id="passwordInput" placeholder="Password...">
+        <button onclick="checkPassword()">ENTER</button>
+        <p id="message" style="color: black;"></p>
+    </div>
+
+    <script>
+        function checkPassword() {
+            var password = document.getElementById("passwordInput").value;
+            
+            // Set your password here! Currently it is '1234'
+            if (password === "Ajay@navina0507") {
+                // If correct, go to your next page
+                window.location.href = "first.html";
+            } else {
+                // If wrong, show an error
+                document.getElementById("message").innerHTML = "DUMBBB MAMA..THINKKK";
+            }
+        }
+    </script>
+
+</body>
+</html>
